@@ -1,10 +1,14 @@
 <div align="center">
-  <img src="assets/profile.jpg" alt="Shan Mohammad" width="170" />
   <h1>Hi, I'm Shan Mohammad 👋</h1>
   <h3>Computer Science Student · Developer · Curious Builder</h3>
   <p>
     I enjoy building useful things, experimenting with ideas, and learning how technology works.<br />
     Currently exploring software development, AI, automation, and cloud computing.
+  </p>
+  <p>
+    <a href="https://github.com/shan-m0hammad">
+      <img src="https://img.shields.io/badge/GitHub-shan--m0hammad-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    </a>
   </p>
 </div>
 
