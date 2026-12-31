@@ -1,84 +1,99 @@
-<div align="center">👋 Hey, I'm Shan Mohammad
+<h1 align="center">Hey there! 👋 I'm Shan Mohammad</h1><h3 align="center">Software Developer | Indie Product Builder | Tech Enthusiast</h3><p align="center">
+  Building software, experimenting with AI, and turning ideas into real-world products.
+</p><p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Products+%26+Experiences;Exploring+AI+%26+Software+Development;Learning+DSA+%26+System+Design;Creating+Games+%26+Applications" alt="Typing SVG" />
+</p>---
 
-Developer • Builder • Tech Enthusiast
+🚀 About Me
 
-Building software, experimenting with AI, and turning ideas into products.
-
-"Profile Views" (https://komarev.com/ghpvc/?username=shan-m0hammad&color=2ea043&style=flat-square)
-
-</div>---
-
-🌤️ Weather Around Me
-
-📍 Saharanpur, Uttar Pradesh, India
-
-<div align="center"><a href="https://wttr.in/Saharanpur">
-<img src="https://wttr.in/Saharanpur.png?lang=en" alt="Live Weather in Saharanpur" />
-</a>Live weather updates powered by wttr.in.
-
-</div>---
-
-💻 About Me
-
-- 🔭 Building projects under Favison Technologies
-- 🎮 Exploring game development with Plural Studios
-- 💡 Interested in AI, software engineering and automation.
-- 🌱 Currently learning C++, DSA and modern development.
-- 🚀 Interested in building products that solve real problems.
-- 🎯 Working towards becoming a better developer every day.
+- 🎓 B.Tech Computer Science Engineering student.
+- 💻 Interested in software development, AI, and product engineering.
+- 🚀 Building independent products under Favison Technologies.
+- 🎮 Exploring browser-based game development through Plural Studios.
+- 🤖 Experimenting with AI-powered applications and automation.
+- 🌱 Currently improving my skills in C++, DSA, full-stack development, and cloud computing.
+- 🎯 Goal: Build useful products that solve real-world problems.
 
 ---
 
-🛠️ Technologies & Tools
+🏢 What I'm Building
 
-<div align="center">"C" (https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-"C++" (https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-"React" (https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-"Next.js" (https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+Favison Technologies
 
-</div>---
+An independent technology company focused on building software products and interactive digital experiences.
 
-🚀 Featured Projects
+Division| Focus
+Plural Studios| Games and interactive experiences
+Favison Software| Software products and applications
 
-🎮 Plural Studios
+Selected Projects
 
-Exploring browser-first games, interactive experiences and creative game development.
+🎮 CHAINWAKE
 
-🧠 Family Memory
+«A browser-based game developed under Plural Studios.»
 
-A private family journal designed to preserve photos, stories and meaningful milestones across generations.
+"Play CHAINWAKE" (https://favison.itch.io/chainwake)
 
-⚡ AI Experiments
+📸 Family Memory
 
-Building AI-powered applications, automation tools and experimental software.
+«A private family journal designed to preserve photos, stories, and meaningful milestones across generations.»
+
+⏰ DoneZo
+
+«A social accountability and reminder application designed to help people stay consistent with shared goals and commitments.»
 
 ---
+
+💻 Tech Stack
+
+Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts" />
+</p>Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+</p>Backend & Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,postgres,mongodb,firebase,supabase" />
+</p>Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,androidstudio,vercel" />
+</p>---
 
 📊 GitHub Statistics
 
-<div align="center"><img height="180" src="https://github-readme-stats.vercel.app/api?username=shan-m0hammad&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" /><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shan-m0hammad&layout=compact&theme=github_dark&hide_border=true" /></div>---
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shan-m0hammad&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shan-m0hammad&layout=compact&theme=github_dark&hide_border=true" />
+</p><p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com/?user=shan-m0hammad&theme=github-dark-blue&hide_border=true" />
+</p>---
 
-🔥 Contribution Streak
+🌱 Currently Exploring
 
-<div align="center"><img src="https://streak-stats.demolab.com?user=shan-m0hammad&theme=github-dark-blue&hide_border=true" /></div>---
+- Artificial Intelligence & Machine Learning
+- Data Structures & Algorithms
+- Full-Stack Application Development
+- Cloud Computing
+- Game Development
+- AI-powered Product Development
 
-🌱 Contribution Activity
+---
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=shan-m0hammad&theme=github-dark&hide_border=true" /></div>---
+🤝 Let's Connect
 
-📫 Connect With Me
+<p align="center">
+  <a href="https://github.com/shan-m0hammad">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>---
 
-<div align="center">""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/shan-m0hammad)
-
-</div>---
-
-<div align="center">"Code. Create. Experiment. Repeat."
-
-Made with curiosity and a little bit of caffeine ☕
-
-</div>
+<p align="center">
+  <i>"Ideas are easy. Building them is the real journey."</i>
+</p><p align="center">
+  Thanks for visiting my profile! ⭐
+</p>
